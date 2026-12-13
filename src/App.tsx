@@ -164,7 +164,7 @@ function Hero() {
       <div className="hero-shade" />
       <div className="hero-content page-width">
         <div className="hero-kicker"><span className="kicker-line" />Executive Sous Chef <span className="kicker-separator">/</span> Culinary professional</div>
-        <h1>Gunesh Ravi<br /><em>Executive Sous Chef</em></h1>
+        <h1><span className="hero-name">Gunesh Ravi</span><br /><em className="hero-role">Executive Sous Chef</em></h1>
         <p className="hero-intro">I’m <strong>Gunesh Ravi</strong>, a dedicated chef with over 14 years of experience in international kitchens, applying for Junior Sous Chef.</p>
         <div className="hero-actions">
           <a className="button button--primary" href="#dishes">Explore my work <ArrowDownRight size={16} /></a>
